@@ -36,10 +36,10 @@
 ## 🛠️ My Favorite Tools & Technologies
 
 <div align="center">
-  <img src="assets/technology-icons.svg" alt="Python, TypeScript, JavaScript, C, Java, Bash, React, Flask, Node.js, Cloudflare, OpenCV, SQLite, Git, GitHub, GitHub Actions, Linux, MQTT and scikit-learn" width="100%" />
+  <img src="assets/technology-icons.svg" alt="Python, TypeScript, JavaScript, C, Java, Bash, React, Flask, Node.js, Cloudflare, OpenCV, SQLite, Git, GitHub, GitHub Actions, Linux, MQTT, scikit-learn, Next.js, Tailwind CSS, Vite, FastAPI, Drizzle ORM, Cloudflare Workers, Cloudflare Pages, LangGraph, ChromaDB, Tesseract OCR, NumPy, pandas, SciPy, Streamlit, MediaPipe, ESP32, Mosquitto, Radix UI, Docker, pytest, Playwright" width="100%" />
 </div>
 
-<sub>Technology icons from <a href="https://simpleicons.org/">Simple Icons</a>. I use these tools across my software, networking, AI and systems projects.</sub>
+<sub>Technology icons from <a href="https://simpleicons.org/">Simple Icons</a>, with text marks for ChromaDB, Tesseract OCR and Playwright. I use these tools across my software, networking, AI and systems projects; the ESP32 tile represents firmware development.</sub>
 
 ---
 
