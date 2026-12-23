@@ -2,9 +2,9 @@
 
 <a href="https://krutharth-portfolio.krutharth-dev.workers.dev/"><img src="assets/developer-hero.svg" alt="Krutharth Prashanth Gowda — computer science student, AI and full-stack developer. Build, test, document, iterate." width="100%"/></a>
 
-<a href="https://krutharth-portfolio.krutharth-dev.workers.dev/"><img src="https://img.shields.io/badge/Portfolio-Explore-0F766E?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio"/></a>
-<a href="https://krutharth-portfolio.krutharth-dev.workers.dev/case-studies.html"><img src="https://img.shields.io/badge/Case_studies-Read-0369A1?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Engineering case studies"/></a>
-<a href="https://krutharth-portfolio.krutharth-dev.workers.dev/resume.html"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-View-6D28D9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Technical résumé"/></a>
+<a href="https://krutharth-portfolio.krutharth-dev.workers.dev/"><img src="https://img.shields.io/badge/Portfolio-Explore-477DA5?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio"/></a>
+<a href="https://krutharth-portfolio.krutharth-dev.workers.dev/case-studies.html"><img src="https://img.shields.io/badge/Case_studies-Read-315F80?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Engineering case studies"/></a>
+<a href="https://krutharth-portfolio.krutharth-dev.workers.dev/resume.html"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-View-596C9B?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Technical résumé"/></a>
 
 <em>Curiosity → working software → evidence → improvement.</em>
 
