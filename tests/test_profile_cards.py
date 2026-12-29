@@ -11,8 +11,8 @@ os.environ.setdefault("PROFILE_OWNER", "example")
 os.environ.setdefault("GH_TOKEN", "offline-test")
 from scripts import profile_cards as cards
 
-LIGHT = ("#ffffff", "#24292f", "#57606a", "#d0d7de", "#0969da")
-DARK = ("#0d1117", "#e6edf3", "#8b949e", "#30363d", "#58a6ff")
+LIGHT = ("#F2F8FF", "#24366A", "#426185", "#B5CBEA", "#24366A")
+DARK = ("#0A182B", "#E7F6FF", "#ADC4E3", "#385C8C", "#75CDDE")
 NS = {"s": "http://www.w3.org/2000/svg"}
 
 
@@ -72,6 +72,10 @@ class ProfileCardsTests(unittest.TestCase):
                 assets = Path("assets")
                 before = {p.name: p.read_bytes() for p in assets.glob("*.svg")}
                 self.assertEqual(len(before), 4)
+                for theme_name, theme in (("light", LIGHT), ("dark", DARK)):
+                    root = ElementTree.fromstring(before[f"profile-stats-{theme_name}.svg"])
+                    self.assertEqual(root.find("s:rect", NS).attrib["fill"], theme[0])
+                    self.assertEqual(root.find(".//s:text", NS).attrib["fill"], theme[4])
                 self.assertIn(b"Python 100.0%", before["top-languages-light.svg"])
                 with patch.object(cards, "get", side_effect=OSError("API unavailable")):
                     with self.assertRaises(OSError):

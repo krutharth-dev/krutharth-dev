@@ -68,7 +68,7 @@ def stats_card(profile, repositories, theme):
     return card("GitHub Stats", body, theme)
 
 
-COLORS = ["#2f81f7", "#f1e05a", "#3572a5", "#f34b7d", "#89e051", "#a371f7"]
+COLORS = ["#5D80C8", "#75CDDE", "#315A9F", "#417FAD", "#8DA5E5", "#3B93A9"]
 
 
 def languages_card(languages, theme):
@@ -103,8 +103,8 @@ def main():
         if not repo["fork"]:
             languages.update(get(f"/repos/{repo['full_name']}/languages"))
     themes = {
-        "light": ("#ffffff", "#24292f", "#57606a", "#d0d7de", "#0969da"),
-        "dark": ("#111516", "#b4cfc7", "#8baaa1", "#344945", "#65d2b1"),
+        "light": ("#F2F8FF", "#24366A", "#426185", "#B5CBEA", "#24366A"),
+        "dark": ("#0A182B", "#E7F6FF", "#ADC4E3", "#385C8C", "#75CDDE"),
     }
     out = Path("assets")
     out.mkdir(exist_ok=True)
